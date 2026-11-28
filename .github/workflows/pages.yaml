@@ -23,7 +23,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Install
-        uses: cachix/install-nix-action@v31.11.5
+        uses: cachix/install-nix-action@v32.1.0
         with:
           extra_nix_config: |
             trusted-public-keys = cache.ysun.co-1:WxPYwT5g3kt9XhUhHPpNLZKI9HIOsVVAuqSHpok8Qt4= cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY=
