@@ -498,6 +498,8 @@ pub fn parse_lexed(input: &str, lexed: &dyn Fn(&str) -> bool) -> Result<Grammar,
                             Kind::Action(body) if directive == "union" => {
                                 grammar.semantic_storage = body.clone()
                             }
+                            // runs before each parse and leaves the accepted language unchanged
+                            Kind::Action(_) if directive == "initial-action" => {}
                             other => {
                                 return Err(Error::at(
                                     args[cursor].source.clone(),
@@ -531,7 +533,7 @@ pub fn parse_lexed(input: &str, lexed: &dyn Fn(&str) -> bool) -> Result<Grammar,
                     }
                     "start" if names.len() == 1 => grammar.start = names[0].clone(),
                     "union" | "expect" | "expect-rr" | "debug" | "locations" | "verbose"
-                    | "define" => {}
+                    | "define" | "initial-action" => {}
                     _ => {
                         return Err(Error::at(
                             source,
@@ -858,6 +860,21 @@ mod tests {
         let grammar = parse("%token END X Y\n%start config\n%%\nconfig: entries END | extension END; entries: | entries X; extension: Y;\n%%").unwrap();
         assert!(grammar.rules.contains_key("extension"));
         assert!(grammar.tokens["Y"].configuration_reachable);
+    }
+
+    #[test]
+    fn initial_actions_do_not_change_the_grammar() {
+        for input in [
+            "%token END\n%initial-action\n{\n  f_parse_init();\n}\n%start config\n%%\nconfig: END;\n%%",
+            "%token END\n%initial-action { f_parse_init(); }\n%start config\n%%\nconfig: END;\n%%",
+        ] {
+            let grammar = parse(input).unwrap();
+            assert_eq!(grammar.start, "config");
+            assert_eq!(
+                grammar.rules["config"].productions[0].symbols,
+                vec![Symbol::Reference("END".into())]
+            );
+        }
     }
 
     #[test]
