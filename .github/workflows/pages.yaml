@@ -23,9 +23,9 @@ jobs:
         with:
           persist-credentials: false
       - name: Install
-        uses: cachix/install-nix-action@v32.1.0
+        uses: nixos/nix-installer-action@v1.1.0
         with:
-          extra_nix_config: |
+          extra-conf: |
             trusted-public-keys = cache.ysun.co-1:WxPYwT5g3kt9XhUhHPpNLZKI9HIOsVVAuqSHpok8Qt4= cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY=
             substituters = https://cache.ysun.co https://cache.nixos.org/
       - name: Build
