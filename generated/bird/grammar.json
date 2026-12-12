@@ -3,7 +3,7 @@
   "compiler_version": "2026.1115.0",
   "source": {
     "version": "3.4.0",
-    "fingerprint": "9064519243b43cf676815b713624394a18bfaf75a913e506f8259f44ff60acfb",
+    "fingerprint": "1adea2fd0ca9bc0e6c7d173e7f9fb3a3240806b80084bae9cf310d4e913487e0",
     "fingerprint_algorithm": "sha256",
     "target": "linux",
     "license": "GPL-2.0-or-later",
@@ -57,7 +57,7 @@
       },
       {
         "path": "client/client.c",
-        "sha256": "8af937427c6ad08bfd08e528763879f756fee12ad1d279e827456140f2822817"
+        "sha256": "46760d69cc33bac13969a75c1ef1c4c68add7856b7340f0f8a83ccfc8c744fa1"
       },
       {
         "path": "client/cmds.Y",
@@ -289,7 +289,7 @@
       },
       {
         "path": "proto/bgp/bgp.c",
-        "sha256": "7daa149dc13853f0b845d9a3cb3a0a330837e9413a585f2a79a0904d5fbb54b4"
+        "sha256": "1b726c67f1935ce346a78d9eb186ee47b14000ccc09a44a701f1967e1ae5334b"
       },
       {
         "path": "proto/bgp/config.Y",
@@ -297,7 +297,7 @@
       },
       {
         "path": "proto/bgp/packets.c",
-        "sha256": "adefbf33865bc10df4c758d902c866d8e2c75cbf649d4ebd3829432bf7d7e58c"
+        "sha256": "93fde12c07594d02c446605b264629fc1a819dda3bc82f77631901fa23e475ab"
       },
       {
         "path": "proto/bmp/Makefile",
@@ -305,7 +305,7 @@
       },
       {
         "path": "proto/bmp/bmp.c",
-        "sha256": "b707019fd19a2dba2bc79c2d90a4e68197c7d912a5187d586684935cc4970ec7"
+        "sha256": "486ff938335e650b315e88861ceb10c63abd4c9a1bcd63810e97fe31d8c77ebd"
       },
       {
         "path": "proto/bmp/config.Y",
@@ -557,7 +557,7 @@
       },
       {
         "path": "sysdep/unix/main.c",
-        "sha256": "7fb0e5baf9e3f1dcebff480336f62135cbad85213bb904cc1af526a5870d9788"
+        "sha256": "5d7c54fad8c76066cd749043a7f250aeebf299ad58c5ec71bdfcbe9ad2068faf"
       },
       {
         "path": "sysdep/unix/random.c",
@@ -123388,11 +123388,11 @@
         "copy_hook": "bgp_copy_config",
         "source": {
           "file": "proto/bgp/bgp.c",
-          "line": 4332
+          "line": 4336
         },
         "copy_source": {
           "file": "proto/bgp/bgp.c",
-          "line": 3865
+          "line": 3869
         },
         "reset_paths": [],
         "resets": {},

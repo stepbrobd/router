@@ -29,11 +29,11 @@
     "bird": {
       "flake": false,
       "locked": {
-        "lastModified": 1795791798,
-        "narHash": "sha256-qAgtnF/y+UOGeIbYKKjHsd1GdjbBr8Cf62tRjGyz5yg=",
+        "lastModified": 1796651158,
+        "narHash": "sha256-53vSpKGOkU/5fVrqHnik7uTsVSShmISwjEDUGicvzI4=",
         "owner": "cz-nic",
         "repo": "bird",
-        "rev": "27ad3c35f7971c45ad046cfaa937e0d4748a3e28",
+        "rev": "f3afca90a6353e183150ae6426304283bd35f604",
         "type": "github"
       },
       "original": {
