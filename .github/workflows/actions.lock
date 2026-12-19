@@ -5,14 +5,14 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/bump.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'nixos/nix-installer-action@v1.1.0'
+        - 'nixos/nix-installer-action@v1.1.1'
     '.github/workflows/ci.yaml': []
     '.github/workflows/merge.yaml': []
     '.github/workflows/pages.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/deploy-pages@v5.0.1'
         - 'actions/upload-pages-artifact@v5.0.0'
-        - 'nixos/nix-installer-action@v1.1.0'
+        - 'nixos/nix-installer-action@v1.1.1'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -36,8 +36,8 @@ dependencies:
         repo_id: 496012378
         uses:
             - 'actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f'
-    'nixos/nix-installer-action@v1.1.0':
-        ref: 'v1.1.0'
-        commit: 'sha1-525a109640dd0e2661aece85cabc342927c86c4e'
+    'nixos/nix-installer-action@v1.1.1':
+        ref: 'v1.1.1'
+        commit: 'sha1-a327cb1833c3e1477682d112e58a40b219d22b78'
         owner_id: 487568
         repo_id: 1140751168
