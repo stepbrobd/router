@@ -1,5 +1,12 @@
 # NixOS Router
 
+> [!WARNING]
+> This repository is being retired. Use
+> [Polyglot](https://github.com/stepbrobd/polyglot) instead. Polyglot is still
+> early, but aims to be a more generic implementation covering BIRD (expect
+> similar/better experience), other routing daemons and other daemon
+> configurations including but not limited to web, DNS and NTP servers.
+
 NixOS Router compiles the source grammar of a routing daemon into a NixOS
 module. It generates configuration and leaves the daemon, its package, secrets
 and host networking to the downstream NixOS configuration.
