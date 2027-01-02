@@ -3,7 +3,7 @@
   "compiler_version": "2026.1115.0",
   "source": {
     "version": "3.4.0",
-    "fingerprint": "1adea2fd0ca9bc0e6c7d173e7f9fb3a3240806b80084bae9cf310d4e913487e0",
+    "fingerprint": "e4a9122e923ffe976b284eb6198eb179ee4a3d11ca2d27e2227844c5ad55e9b3",
     "fingerprint_algorithm": "sha256",
     "target": "linux",
     "license": "GPL-2.0-or-later",
@@ -285,7 +285,7 @@
       },
       {
         "path": "proto/bgp/attrs.c",
-        "sha256": "eb7dd1933aebc286b52de0fa233c46e54d1027ca96c58fee5ee6b601f5c06803"
+        "sha256": "95bf7dd708a718f2b0be0292f1b9162df781dca2fce69918be26b42ae6e29e16"
       },
       {
         "path": "proto/bgp/bgp.c",
